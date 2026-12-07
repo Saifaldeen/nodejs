@@ -5,7 +5,7 @@ function setIntervalCounter() {
         if (setOut === 5) clearInterval(interval);
         setOut++;
     
-    }, 1000)
+    }, 2000)
 
 }
 
