@@ -1,5 +1,6 @@
-// SetInterval function to way to can use to repeat task over time
-//Use setTOut variable way to control exit the interval
+// SetInterval function to way that can use and repeat task over time
+//Use setCounter variable to control exit the interval
+//Or Can use setTimeOut to set time to exit the interval
 
 
 let setCounter = 0;
