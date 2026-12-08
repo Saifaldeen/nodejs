@@ -11,9 +11,16 @@
   "type": "module",
   "main": "app.js",
   "scripts": {
-    "run": "node app.js"
+    "run": "node app.js",
+    "login": "node callback.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "dependencies": {
+    "child_process": "^1.0.2",
+    "crypto": "^1.0.1",
+    "http": "^0.0.1-security",
     "path": "^0.12.7"
   }
 }
