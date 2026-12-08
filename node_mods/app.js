@@ -7,6 +7,8 @@ async function loadData() {
   const data = await response.json();
   
   console.log(`3. Data arrived: ${data.products[0].title}`);
+  console.log(`3. Data arrived: ${data.products[0].description}`);
+  
 }
 
 loadData();
