@@ -18,10 +18,10 @@ function setIntervalCounter() {
     let interval = setInterval(() => {
 
         console.log(`Step ${setCounter} to go.`);
-        // if(setCounter === 5) clearInterval(interval); // this is only if what exit with set counter.
+        // if(setCounter === 5) clearInterval(interval); // this is only if wanted to exit interval with counter set.
         setCounter++;
 
-        setTimeout(() => { clearInterval(interval) }, setTimeExit); // this set exit with time
+        setTimeout(() => { clearInterval(interval) }, setTimeExit); // this set to exit the interval with timeout
     }, 1000)
 
 }
