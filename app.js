@@ -1,4 +1,4 @@
-// SetInterval function to way that can use and repeat task over time
+// SetIntervalCounter function to way that can use and repeat task over time
 //Use setCounter variable to control exit the interval
 //Or Can use setTimeOut to set time to exit the interval
 
