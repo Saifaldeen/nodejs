@@ -1,0 +1,19 @@
+{
+  "name": "node_mods",
+  "version": "1.0.0",
+  "description": "Tu",
+  "repository": {
+    "type": "git",
+    "url": "node_mods"
+  },
+  "license": "ISC",
+  "author": "Saifaldeen A",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "run": "node app.js"
+  },
+  "dependencies": {
+    "path": "^0.12.7"
+  }
+}
